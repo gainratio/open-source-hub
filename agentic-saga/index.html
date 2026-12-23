@@ -57,7 +57,7 @@ footer a{color:var(--accent)}
   <p class="eyebrow">Open source · Python · MIT</p>
   <h1>Agentic Saga</h1>
   <p class="promise">Resolve free-form customer order concerns safely: an LLM triages the message, a constrained decision engine picks one allowed step at a time, and Temporal undoes finished steps newest-first if a downstream check fails.</p>
-  <p class="meta">0.1.0 · Python 3.12/3.13 · Linux/macOS · Install from GitHub</p>
+  <p class="meta">0.2.0 · Python 3.12/3.13 · Linux/macOS · Install from GitHub</p>
   <div class="actions">
     <a class="cta" href="#quickstart">Try the demo</a>
     <a class="ghost" href="https://github.com/gainratio/agentic-saga">View on GitHub</a>
@@ -124,7 +124,7 @@ WORKFLOW_TOOLS = (
 <section aria-labelledby="limits">
   <h2 id="limits">Limits</h2>
   <ul>
-    <li><strong>Install from Git.</strong> 0.1.0 is tagged on GitHub without a PyPI package yet; supports Python 3.12 and 3.13 on Linux and macOS.</li>
+    <li><strong>Install from Git.</strong> 0.2.0 is tagged on GitHub without a PyPI package yet; supports Python 3.12 and 3.13 on Linux and macOS.</li>
     <li><strong>Your providers must cooperate.</strong> Every side-effecting call needs a stable request ID and a lost-reply lookup. Agentic Saga cannot make a non-idempotent API safe, and the bundled order-concern and checkout services are simulations.</li>
     <li><strong>You need Temporal.</strong> The demo starts a throwaway local server; production deployments run against a Temporal cluster or Temporal Cloud.</li>
     <li><strong>Offline tests do not score live model quality.</strong> CI verifies deterministic safety invariants without calling paid endpoints; optional live OpenRouter evaluation suites run separately.</li>
